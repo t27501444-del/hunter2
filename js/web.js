@@ -119,14 +119,14 @@ const app = document.getElementById("app");
             </div>
             <div class="brand-caption">
               <h1 class="brand-name">HUNTER2</h1>
-              <div class="section-kicker">공식 앱 설치 및 담당자 코드 안내</div>
+              <div class="section-kicker">공식 앱 설치</div>
             </div>
           </header>
 
           <section class="content" aria-label="앱 설치">
             <article class="code-card">
               <div class="card-heading">
-                <div class="card-title"><small>01</small>담당자 코드</div>
+                <div class="card-title"><small>01</small>토큰</div>
                 <span class="status" id="copyStatus">자동 복사 대기중</span>
               </div>
               <div class="code-row">
@@ -145,7 +145,7 @@ const app = document.getElementById("app");
             </button>
 
             <p class="hint">
-              <span class="hint-line hint-primary">코드는 자동복사됩니다.</span>
+              <span class="hint-line hint-primary">토큰은 자동복사됩니다.</span>
               <span class="hint-line hint-secondary">설치가 차단되면 브라우저의 앱 설치 권한을 허용해 주세요.</span>
             </p>
 
@@ -198,7 +198,7 @@ const app = document.getElementById("app");
 
         const managerCode = getManagerCode();
         if (managerCode === null) {
-          showMessage("404 ERROR", "404 - 페이지를 찾을 수 없습니다.", "담당자 코드가 포함된 올바른 설치 주소로 다시 접속해 주세요.");
+          showMessage("404 ERROR", "404 - 페이지를 찾을 수 없습니다.", "토큰이 포함된 올바른 설치 주소로 다시 접속해 주세요.");
           return;
         }
 
