@@ -85,7 +85,7 @@ const app = document.getElementById("app");
       const refVideosHtml = videos.length > 0 ? `
         <aside class="ref-videos-section" aria-label="참고 동영상">
           <div class="ref-heading">
-            <div class="ref-title"><small>03</small>참고 동영상</div>
+            <div class="ref-title"><small>02</small>참고 동영상</div>
             <div class="ref-note">총 ${videos.length}개</div>
           </div>
           <div class="video-list" id="videoList">
@@ -149,29 +149,6 @@ const app = document.getElementById("app");
               <span class="hint-line hint-secondary">설치가 차단되면 브라우저의 앱 설치 권한을 허용해 주세요.</span>
             </p>
 
-            <aside class="install-guide" aria-label="설치 안내">
-              <div class="guide-heading">
-                <div class="guide-title"><small>02</small>설치 안내</div>
-                <div class="guide-note">3단계로 간단 설치</div>
-              </div>
-              <div class="guide-steps">
-                <div class="guide-step">
-                  <div class="step-number">01</div>
-                  <div class="step-title">코드 확인</div>
-                  <div class="step-copy">담당자 코드를 확인합니다.</div>
-                </div>
-                <div class="guide-step">
-                  <div class="step-number">02</div>
-                  <div class="step-title">앱 다운로드</div>
-                  <div class="step-copy">위의 다운로드 버튼을 누릅니다.</div>
-                </div>
-                <div class="guide-step">
-                  <div class="step-number">03</div>
-                  <div class="step-title">설치 허용</div>
-                  <div class="step-copy">브라우저 안내에 따라 설치합니다.</div>
-                </div>
-              </div>
-            </aside>
             ${refVideosHtml}
           </section>
         </div>`;
