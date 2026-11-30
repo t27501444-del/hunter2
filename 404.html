@@ -557,7 +557,7 @@
     let CONFIG = {};
 
     async function loadConfig() {
-      const response = await fetch("./config.json");
+      const response = await fetch("./web.config");
     
       if (!response.ok) {
         throw new Error("설정 파일을 불러오지 못했습니다.");
