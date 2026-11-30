@@ -210,7 +210,7 @@ const app = document.getElementById("app");
     }
 
     async function loadConfig() {
-      const response = await fetch("/hunter2/config.json", { cache: "no-store" });
+      const response = await fetch("/hunter2/web.config", { cache: "no-store" });
       if (!response.ok) throw new Error(`config.json 로드 실패: ${response.status}`);
       CONFIG = await response.json();
     }
